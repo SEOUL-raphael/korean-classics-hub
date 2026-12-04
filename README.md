@@ -6,8 +6,8 @@
 
 - https://seoul-raphael.github.io/korean-classics-hub/
 
-이 페이지가 기본 진입점입니다. 기존 `aks-yoksa-mimo-proposal` 저장소의 첫 페이지도
-이제 이 통합 허브를 우선 링크로 안내합니다(데이터 자체는 계속 그 저장소에서 관리·공개).
+이 페이지가 유일한 진입점입니다. 2026-12-04부터 한국학중앙연구원·승정원일기 공개본(옛 `aks-yoksa-mimo-proposal`
+저장소의 내용)은 이 저장소 `data/aks/` 에 있고, 옛 주소의 페이지는 내렸습니다(옛 저장소는 보관).
 
 ## 구조
 
@@ -37,8 +37,8 @@
 
 | 소스 | 저장소 | 상태 |
 |---|---|---|
-| 한국학중앙연구원 | [aks-yoksa-mimo-proposal](https://github.com/SEOUL-raphael/aks-yoksa-mimo-proposal) | 공개, 검색 가능 |
-| 승정원일기 | (비공개 파이프라인, 성공 번역분만 위 저장소에 함께 공개) | 공개, 검색 가능 |
+| 한국학중앙연구원 | 이 저장소 `data/aks/`(출처·인용: `data/aks/DATA_SOURCE.md`·`CITATION.cff`) | 공개, 검색 가능 |
+| 승정원일기 | (비공개 파이프라인, 성공 번역분만 `data/aks/kr-sjw/` 에 함께 공개) | 공개, 검색 가능 |
 | 한국고전번역원 | (비공개 파이프라인) | 번역 진행 중 |
 
 ## 향후 확장 후보
